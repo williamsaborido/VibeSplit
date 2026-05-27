@@ -30,7 +30,7 @@ VibeSplit is a high-vibe, socially conscious tip calculator designed for modern 
 
 ### Installation
 
-1. Clone the repository
+1. Clone or download the source code.
 2. Install dependencies:
    ```bash
    npm install
@@ -50,6 +50,27 @@ To explore or debug the GenAI flows with the Genkit UI:
 ```bash
 npm run genkit:dev
 ```
+
+## 📤 Pushing to GitHub
+
+To host this code on your own GitHub account:
+
+1. Initialize git locally:
+   ```bash
+   git init
+   ```
+2. Stage and commit files:
+   ```bash
+   git add .
+   git commit -m "Initial commit"
+   ```
+3. Create a repo on [GitHub](https://github.com/new).
+4. Link and push:
+   ```bash
+   git remote add origin <your-repo-url>
+   git branch -M main
+   git push -u origin main
+   ```
 
 ## 📁 Project Structure
 
