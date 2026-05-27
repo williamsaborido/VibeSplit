@@ -1,3 +1,10 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "receipt-scanning",
+      "description": "Abstract neon receipt scanning visual",
+      "imageUrl": "https://picsum.photos/seed/vibe1/600/800",
+      "imageHint": "neon receipt"
+    }
+  ]
 }
